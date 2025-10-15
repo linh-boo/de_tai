@@ -1,4 +1,4 @@
 Danh sách đề tài sinh viên Vật Lý Điện Tử - 2025
   1. Giải mã AES 16 sử dụng thuật toán Grover trong Qsun
-  2. Quản lý cơ sở dữ liệu phi cấu trúc (MongoDB) sử dụng thuật toán Grover trong QSun
+  2. Tăng tốc tìm kiếm trong cơ sở dữ liệu phi cấu trúc (MongoDB) sử dụng thuật toán Grover trong QSun
   3. Tăng tốc QSun bằng state vector sử dụng tensorflow-gpu chạy trên GPU
